@@ -6,6 +6,7 @@ HTML Dom basic manipulations
 import * as Dom from "rvjs-dom";
 ```
 
+- [Dom.Attribute](https://github.com/rozaverta/rvjs-dom/Attribute)
 - [Dom.ClassName](https://github.com/rozaverta/rvjs-dom/ClassName)
 - [Dom.Collection](https://github.com/rozaverta/rvjs-dom/Collection)
 - [Dom.Collection](https://github.com/rozaverta/rvjs-dom/Element)
