@@ -1,4 +1,4 @@
-## Dom.ClassName
+# Dom.ClassName
 
 > `Object` \
 Class name html nodes manipulations
