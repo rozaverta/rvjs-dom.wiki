@@ -6,12 +6,12 @@ HTML Dom basic manipulations
 import * as Dom from "rvjs-dom";
 ```
 
-- [Dom.Attribute](https://github.com/rozaverta/rvjs-dom/Attribute)
-- [Dom.ClassName](https://github.com/rozaverta/rvjs-dom/ClassName)
-- [Dom.Collection](https://github.com/rozaverta/rvjs-dom/Collection)
-- [Dom.Collection](https://github.com/rozaverta/rvjs-dom/Element)
-- [Dom.Evn](https://github.com/rozaverta/rvjs-dom/Evn)
-- [Dom.Offset](https://github.com/rozaverta/rvjs-dom/Offset)
-- [Dom.Page](https://github.com/rozaverta/rvjs-dom/Page)
-- [Dom.Style](https://github.com/rozaverta/rvjs-dom/Style)
-- [Dom.StyleSheets](https://github.com/rozaverta/rvjs-dom/StyleSheets)
+- [Dom.Attribute](https://github.com/rozaverta/rvjs-dom/wiki/Attribute)
+- [Dom.ClassName](https://github.com/rozaverta/rvjs-dom/wiki/ClassName)
+- [Dom.Collection](https://github.com/rozaverta/rvjs-dom/wiki/Collection)
+- [Dom.Collection](https://github.com/rozaverta/rvjs-dom/wiki/Element)
+- [Dom.Evn](https://github.com/rozaverta/rvjs-dom/wiki/Evn)
+- [Dom.Offset](https://github.com/rozaverta/rvjs-dom/wiki/Offset)
+- [Dom.Page](https://github.com/rozaverta/rvjs-dom/wiki/Page)
+- [Dom.Style](https://github.com/rozaverta/rvjs-dom/wiki/Style)
+- [Dom.StyleSheets](https://github.com/rozaverta/rvjs-dom/wiki/StyleSheets)
